@@ -6,34 +6,20 @@ String info = "Aim at a target to see the session";
 
 void setup() {
   size(1100, 520);
-<<<<<<< HEAD
-  data = loadTable("kovaaks_heatmap_data.csv", "header");
-=======
   data = loadTable("kovaaks_heatmap_data 1.csv", "header");
->>>>>>> cfb0905b872758f74be1c00f5ffc5d2dcfdd6015
   noCursor();
 }
 
 void draw() {
-<<<<<<< HEAD
-  background(0);
-=======
   background(25, 28, 35);
->>>>>>> cfb0905b872758f74be1c00f5ffc5d2dcfdd6015
   info = "Aim at a target to see the session";
 
   fill(255);
   textAlign(LEFT, CENTER);
   textSize(24);
-<<<<<<< HEAD
-  text("KovaaK's training tracker", 40, 40);
-  textSize(14);
-  text("Bigger target = more minutes     Yellow = personal best", 40, 70);
-=======
   text("KovaaK's Training Range", 40, 40);
   textSize(14);
   text("Bigger target = more minutes     Gold = personal best", 40, 70);
->>>>>>> cfb0905b872758f74be1c00f5ffc5d2dcfdd6015
   for (int i = 0; i < 7; i++) {
     text(days[i], 30, 130 + i * 50);
   }
@@ -95,11 +81,7 @@ void drawBullseye(float x, float y, float size, boolean pb) {
 
 // My own method: replaces the mouse with an aiming crosshair
 void drawCrosshair(float x, float y) {
-<<<<<<< HEAD
-  stroke(255, 0, 0);
-=======
   stroke(0, 255, 120);
->>>>>>> cfb0905b872758f74be1c00f5ffc5d2dcfdd6015
   strokeWeight(2);
   line(x - 12, y, x - 4, y);
   line(x + 4, y, x + 12, y);
